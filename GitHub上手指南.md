@@ -16,8 +16,8 @@
 
 ## 我的第一次操作清单
 
-- [ ] 在 GitHub 网页上直接编辑这份文件（点文件 → 铅笔图标），加一句话然后 Commit
-- [ ] 创建一个 Issue，标题写"我的第一个 Issue"，然后关闭它
+- [x] 在 GitHub 网页上直接编辑这份文件（点文件 → 铅笔图标），加一句话然后 Commit ✅ 2026-11-28 已完成
+- [x] 创建一个 Issue，标题写"我的第一个 Issue"，然后关闭它 ✅ 2026-11-28 已完成
 - [ ] 新建一个分支，改点东西，发起一个 Pull Request
 - [ ] 把这个 PR 合并回 main 分支
 
@@ -26,7 +26,11 @@
 - 我的主页：https://github.com/Adaji0520
 - 本仓库：https://github.com/Adaji0520/hello-github
 
+## 学习进度
+
+- 2026-11-28：今天我开始学 GitHub 了
+- 2026-11-28：完成第一次提交和第一个 Issue；Kimi 在 `practice/my-first-branch` 分支上演示分支与 PR 流程
+
 ## 下一步
 
 学会网页操作后，可以装 Git 命令行或 GitHub Desktop，把仓库 clone 到本地写代码，再 push 上来。
-今天我开始学 GitHub 了
