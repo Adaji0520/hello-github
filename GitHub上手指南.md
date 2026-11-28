@@ -29,3 +29,4 @@
 ## 下一步
 
 学会网页操作后，可以装 Git 命令行或 GitHub Desktop，把仓库 clone 到本地写代码，再 push 上来。
+今天我开始学 GitHub 了
